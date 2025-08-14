@@ -16,6 +16,8 @@ export default class AddNoteScreen {
 
   }
 
+  
+
   async clickOnAddNote(){
     await $("//*[@text='Add note']").click();
   }

@@ -2,6 +2,7 @@
   "name": "mobileautomation",
   "type": "module",
   "devDependencies": {
+    "@wdio/allure-reporter": "^9.19.1",
     "@wdio/appium-service": "^9.18.4",
     "@wdio/browserstack-service": "^9.19.1",
     "@wdio/cli": "^9.18.4",
@@ -17,6 +18,7 @@
     "wdio": "wdio run ./wdio.conf.js"
   },
   "dependencies": {
+    "allure-commandline": "^2.34.1",
     "dotenv": "^17.2.1"
   }
 }
